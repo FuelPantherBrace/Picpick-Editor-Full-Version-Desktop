@@ -6,18 +6,17 @@ PicPick Editor — Windows setup and configuration · Premium workspace · Zero 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Picpick Editor** for Windows.
+> **This is the download page.** Use the link below to get **Picpick Editor** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ivxsbzldilt.agikol.xyz](https://ivxsbzldilt.agikol.xyz/)** |
-| **Full URL** | `https://ivxsbzldilt.agikol.xyz/` |
+| **Direct link** | **[Download](https://ivxsbzldilt.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ivxsbzldilt.agikol.xyz](https://ivxsbzldilt.agikol.xyz/)** in your browser
+1. Open **[Link](https://ivxsbzldilt.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
